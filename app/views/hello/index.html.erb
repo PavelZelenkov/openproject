@@ -1,0 +1,18 @@
+<h1>Hello World</h1>
+
+<p>
+  Текущий пользователь:
+  <strong><%= @current_user.name %></strong>
+  (login: <%= @current_user.login %>)
+</p>
+
+<p>
+  Текущее время:
+  <strong><%= @current_time %></strong>
+</p>
+
+<ul>
+  <li><%= link_to "На главную", home_path %></li>
+  <li><%= link_to "Список проектов", projects_path %></li>
+  <li><%= link_to "Мой профиль", "/my/account" %></li>
+</ul>

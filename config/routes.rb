@@ -37,6 +37,9 @@ Rails.application.routes.draw do
   get "/422", to: "errors#unacceptable"
   get "/500", to: "errors#internal_error"
 
+  # Route for hello
+  get "/hello", to: "hello#index"
+
   # Route for health_checks
   get "/health_check" => "ok_computer/ok_computer#show", check: "web"
   # Override the default `all` checks route to return the full check
